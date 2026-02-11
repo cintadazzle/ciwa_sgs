@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Pengelola Data Pengguna</title>
+<link rel="stylesheet" href="datapengguna.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<div class="header">
+
+  <!-- KIRI -->
+  <div class="back"
+       onclick="window.location.href='dashboard.html'">
+    ⬅ Kembali
+  </div>
+
+  <!-- TENGAH -->
+  <h2 class="title">
+    Pengelola Data Pengguna
+  </h2>
+</div>
+
+
+</div>
+
+<!-- SEARCH -->
+<div class="search-box">
+  <input 
+    type="text" 
+    id="searchInput" 
+    placeholder="Cari data..."
+    onkeyup="searchTable()"
+  >
+</div>
+
+
+<!-- TABEL -->
+<div class="table-container">
+
+<table>
+  <thead>
+    <tr>
+      <th>Nama pengguna</th>
+      <th>Nama barang</th>
+      <th>Aksi</th>
+    </tr>
+  </thead>
+
+  <tbody id="dataTable">
+
+    <tr>
+      <td>Cinta</td>
+      <td>Laptop</td>
+      <td>
+        <button class="btn-hapus" onclick="openModal(this)">
+          Hapus
+        </button>
+      </td>
+    </tr>
+
+    <tr>
+      <td>Zahwa</td>
+      <td>Proyektor</td>
+      <td>
+        <button class="btn-hapus" onclick="openModal(this)">
+          Hapus
+        </button>
+      </td>
+    </tr>
+
+    <tr>
+      <td>Rizkiya</td>
+      <td>Stopkontak</td>
+      <td>
+        <button class="btn-hapus" onclick="openModal(this)">
+          Hapus
+        </button>
+      </td>
+    </tr>
+
+    <tr>
+      <td>Sintiyah</td>
+      <td>Speaker</td>
+      <td>
+        <button class="btn-hapus" onclick="openModal(this)">
+          Hapus
+        </button>
+      </td>
+    </tr>
+
+  </tbody>
+</table>
+
+</div>
+
+<!-- MODAL -->
+<div class="modal" id="modalHapus">
+  <div class="modal-box">
+    <h3>Konfirmasi</h3>
+    <p>Yakin mau hapus data ini?</p>
+
+    <div class="modal-btn">
+      <button onclick="closeModal()">Batal</button>
+      <button class="yes" onclick="hapusData()">Hapus</button>
+    </div>
+  </div>
+</div>
+
+<script src="datapengguna.js"></script>
+</body>
+</html>

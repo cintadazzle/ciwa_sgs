@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Dashboard Admin</title>
+  <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+
+<!-- SIDEBAR -->
+<div class="sidebar" id="sidebar">
+
+  <h2 class="logo">School General Storage</h2>
+
+  <div class="admin-box">
+    <div class="icon">👤</div>
+    <h1>ADMIN</h1>
+  </div>
+
+  <ul class="menu">
+
+  <li class="menu-item active">
+    <a href="dashboard.html">Dashboard</a>
+  </li>
+
+  <li class="menu-item">
+    <a href="pengembalian.html">
+      Pencatatan Pengembalian
+    </a>
+  </li>
+
+  <li class="menu-item">
+    <a href="persetujuan.html">
+      Persetujuan Peminjaman
+    </a>
+  </li>
+
+  <li class="menu-item">
+    <a href="datapengguna.html">
+      Pengelola Data Pengguna
+    </a>
+  </li>
+
+</ul>
+
+<!-- MODAL LOGOUT -->
+<div class="modal" id="logoutModal">
+
+  <div class="modal-content">
+    <h2>Konfirmasi Logout</h2>
+    <p>Yakin mau logout?</p>
+
+    <div class="modal-buttons">
+      <button class="btn-cancel" onclick="closeModal()">Batal</button>
+      <button class="btn-logout" onclick="logout()">Logout</button>
+    </div>
+  </div>
+
+</div>
+
+  <div class="logout" onclick="openModal()">⬅ Logout</div>
+
+</div>
+
+
+
+<!-- MAIN -->
+<div class="main">
+
+  <div class="topbar">
+    <div class="toggle-btn" onclick="toggleSidebar()">☰</div>
+    <h2>Dashboard Admin</h2>
+    <div class="profile">👤</div>
+  </div>
+
+  <h1 class="welcome">
+    Selamat datang di admin school general storage
+  </h1>
+
+<div class="card"
+     onclick="window.location.href='pengembalian.html'">
+  Pencatatan Pengembalian <span>⋮</span>
+</div>
+
+<div class="card"
+     onclick="window.location.href='persetujuan.html'">
+  Persetujuan Peminjaman <span>⋮</span>
+</div>
+
+<div class="card"
+     onclick="window.location.href='datapengguna.html'">
+  Pengelola Data Pengguna <span>⋮</span>
+</div>
+
+
+</div>
+
+<script src="dashboard.js"></script>
+</body>
+</html>

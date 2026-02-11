@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Persetujuan Peminjaman</title>
+<link rel="stylesheet" href="persetujuan.css">
+</head>
+<body>
+
+<div class="main">
+
+  <!-- BACK BUTTON -->
+  <div class="back-btn"
+       onclick="window.location.href='dashboard.html'">
+    ← Kembali
+  </div>
+
+  <h2>Pencatatan Pengembalian</h2>
+
+  <!-- isi halaman -->
+  
+</div>
+
+
+<div class="container">
+
+  <h1>Persetujuan Peminjaman</h1>
+
+  <!-- SEARCH -->
+  <div class="search-box">
+    <input 
+      type="text"
+      id="searchInput"
+      placeholder="Cari data..."
+      onkeyup="searchTable()">
+  </div>
+
+  <!-- TABEL -->
+  <table id="dataTable">
+
+    <thead>
+      <tr>
+        <th>Nama</th>
+        <th>Barang</th>
+        <th>Tgl Pinjam</th>
+        <th>Tgl Kembali</th>
+        <th>Tujuan</th>
+        <th>Status</th>
+        <th>Aksi</th>
+      </tr>
+    </thead>
+
+    <tbody id="tableBody">
+
+      <tr>
+        <td>Cinta</td>
+        <td>Laptop</td>
+        <td>21/01/2026</td>
+        <td>21/01/2026</td>
+        <td>Belajar Indo</td>
+        <td class="status">Pending</td>
+        <td>
+          <button class="btn-setuju"
+            onclick="setujui(this)">
+            ✔
+          </button>
+          <button class="btn-tolak"
+            onclick="tolak(this)">
+            ✖
+          </button>
+        </td>
+      </tr>
+
+      <tr>
+        <td>Zahwa</td>
+        <td>Proyektor</td>
+        <td>21/01/2026</td>
+        <td>21/01/2026</td>
+        <td>Matematika</td>
+        <td class="status">Pending</td>
+        <td>
+          <button class="btn-setuju"
+            onclick="setujui(this)">✔</button>
+          <button class="btn-tolak"
+            onclick="tolak(this)">✖</button>
+        </td>
+      </tr>
+
+    </tbody>
+  </table>
+
+</div>
+
+<script src="persetujuan.js"></script>
+</body>
+</html>
